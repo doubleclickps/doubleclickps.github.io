@@ -36,7 +36,7 @@
       "name": "بلايستيشن 4 فات معدل",
       "price": 8500,
       "price_note": "بدراعين + ألعاب",
-      "image": "assets/img/products/ps4-fat.jpg",
+      "image": "assets/img/products/ps4-fat.jpg?v=20270102",
       "bundle": {
         "label": "جرابين + شنطة + شاحن",
         "price": 9000,
@@ -45,7 +45,7 @@
       "in_stock": true,
       "name_en": "PlayStation 4 Fat, modded",
       "price_note_en": "Two controllers + games",
-      "image_en": "assets/img/products/ps4-fat-en.jpg"
+      "image_en": "assets/img/products/ps4-fat-en.jpg?v=20270102"
     },
     {
       "id": "ps4-slim",
@@ -53,7 +53,7 @@
       "name": "بلايستيشن 4 سليم معدل",
       "price": 9500,
       "price_note": "بدراعين + ألعاب",
-      "image": "assets/img/products/ps4-slim.jpg",
+      "image": "assets/img/products/ps4-slim.jpg?v=20270102",
       "bundle": {
         "label": "جرابين + شنطة + شاحن",
         "price": 10000,
@@ -62,7 +62,7 @@
       "in_stock": true,
       "name_en": "PlayStation 4 Slim, modded",
       "price_note_en": "Two controllers + games",
-      "image_en": "assets/img/products/ps4-slim-en.jpg"
+      "image_en": "assets/img/products/ps4-slim-en.jpg?v=20270102"
     },
     {
       "id": "ps4-pro",
@@ -70,7 +70,7 @@
       "name": "بلايستيشن 4 برو معدل",
       "price": 13500,
       "price_note": "بدراعين + ألعاب",
-      "image": "assets/img/products/ps4-pro.jpg",
+      "image": "assets/img/products/ps4-pro.jpg?v=20270102",
       "bundle": {
         "label": "جرابين + شنطة + شاحن",
         "price": 14000,
@@ -79,7 +79,7 @@
       "in_stock": true,
       "name_en": "PlayStation 4 Pro, modded",
       "price_note_en": "Two controllers + games",
-      "image_en": "assets/img/products/ps4-pro-en.jpg"
+      "image_en": "assets/img/products/ps4-pro-en.jpg?v=20270102"
     },
     {
       "id": "ps5-slim-digital",
@@ -87,33 +87,33 @@
       "name": "بلايستيشن 5 سليم ديجيتال",
       "price": 37000,
       "price_note": "نسخة ديجيتال",
-      "image": "assets/img/products/ps5-slim-digital.jpg",
+      "image": "assets/img/products/ps5-slim-digital.jpg?v=20270102",
       "in_stock": true,
       "name_en": "PlayStation 5 Slim Digital",
       "price_note_en": "Digital edition",
-      "image_en": "assets/img/products/ps5-slim-digital-en.jpg"
+      "image_en": "assets/img/products/ps5-slim-digital-en.jpg?v=20270102"
     },
     {
       "id": "ds4-high-copy",
       "category": "controllers",
       "name": "دراع بلايستيشن 4 هاي كوبي جديد",
       "price": 600,
-      "image": "assets/img/products/ds4.jpg",
+      "image": "assets/img/products/ds4.jpg?v=20270102",
       "in_stock": true,
       "name_en": "PlayStation 4 controller, high copy, new",
       "price_note_en": null,
-      "image_en": "assets/img/products/ds4-en.jpg"
+      "image_en": "assets/img/products/ds4-en.jpg?v=20270102"
     },
     {
       "id": "ds5-import",
       "category": "controllers",
       "name": "دراع بلايستيشن 5 استيراد",
       "price": 2500,
-      "image": "assets/img/products/dualsense.jpg",
+      "image": "assets/img/products/dualsense.jpg?v=20270102",
       "in_stock": true,
       "name_en": "PlayStation 5 controller, imported",
       "price_note_en": null,
-      "image_en": "assets/img/products/dualsense-en.jpg"
+      "image_en": "assets/img/products/dualsense-en.jpg?v=20270102"
     },
     {
       "id": "dock-dobe-tp4-002",
