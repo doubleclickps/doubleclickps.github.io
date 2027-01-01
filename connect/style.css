@@ -27,6 +27,7 @@ body{font-family:'DCX Cairo',system-ui,-apple-system,'Segoe UI',Tahoma,sans-seri
 .dcx-ico.is-wa{background:#25d366}
 .dcx-ico.is-fb{background:#1877f2}
 .dcx-ico.is-map{background:var(--cyan)}
+.dcx-ico.is-ig{background:linear-gradient(135deg,#f9ce34 0%,#ee2a7b 52%,#6228d7 100%)}
 .dcx-ico.is-soon{background:#eef1f6;color:#9aa3b2}
 .dcx-tile.is-soon{background:#fbfcfe;border-style:dashed;border-color:#d9e0ea;box-shadow:none;cursor:default}
 .dcx-tile.is-soon b{color:#7b8494}
