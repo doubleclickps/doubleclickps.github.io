@@ -1,0 +1,152 @@
+{
+  "_howto": "ده الملف الوحيد اللي بيتعدل لما تيجي منتجات جديدة. كل منتج: { \"id\": \"p1\", \"category\": \"playstation\", \"name\": \"اسم المنتج\", \"price\": 8500, \"price_note\": \"سطر توضيحي\", \"image\": \"assets/img/products/p1.jpg\", \"badge\": \"جديد\", \"in_stock\": true, \"bundle\": { \"label\": \"جرابين + شنطة + شاحن\", \"price\": 9000 } }. لو price فاضي أو null بتظهر \"اسأل عن السعر\". لو مفيش image بتظهر أيقونة الفئة مع كلمة \"صورة قريبًا\" — الصور بتتحط في assets/img/products. bundle اختياري وبيظهر كسطر عرض تحت السعر.",
+  "categories": [
+    {
+      "id": "playstation",
+      "name": "بلايستيشن",
+      "icon": "i-console",
+      "desc": "أجهزة بلايستيشن 4 و5 — معدلة وبدراعين وألعاب.",
+      "slots": 0,
+      "name_en": "PlayStation",
+      "desc_en": "PlayStation 4 and 5 consoles, modded, with two controllers and games."
+    },
+    {
+      "id": "controllers",
+      "name": "دراعات",
+      "icon": "i-gamepad",
+      "desc": "دراعات بلايستيشن 4 و5 — هاي كوبي واستيراد.",
+      "slots": 0,
+      "name_en": "Controllers",
+      "desc_en": "PlayStation 4 and 5 controllers, high copy and imported."
+    },
+    {
+      "id": "accessories",
+      "name": "إكسسوارات",
+      "icon": "i-tools",
+      "desc": "قواعد شحن وجرابات وشنط وشواحن.",
+      "slots": 0,
+      "name_en": "Accessories",
+      "desc_en": "Charging docks, controller cases, bags and chargers."
+    }
+  ],
+  "products": [
+    {
+      "id": "ps4-fat",
+      "category": "playstation",
+      "name": "بلايستيشن 4 فات معدل",
+      "price": 8500,
+      "price_note": "بدراعين + ألعاب",
+      "image": "assets/img/products/ps4-fat.jpg",
+      "bundle": {
+        "label": "جرابين + شنطة + شاحن",
+        "price": 9000,
+        "label_en": "2 controller cases + bag + charger"
+      },
+      "in_stock": true,
+      "name_en": "PlayStation 4 Fat, modded",
+      "price_note_en": "Two controllers + games"
+    },
+    {
+      "id": "ps4-slim",
+      "category": "playstation",
+      "name": "بلايستيشن 4 سليم معدل",
+      "price": 9500,
+      "price_note": "بدراعين + ألعاب",
+      "image": "assets/img/products/ps4-slim.jpg",
+      "bundle": {
+        "label": "جرابين + شنطة + شاحن",
+        "price": 10000,
+        "label_en": "2 controller cases + bag + charger"
+      },
+      "in_stock": true,
+      "name_en": "PlayStation 4 Slim, modded",
+      "price_note_en": "Two controllers + games"
+    },
+    {
+      "id": "ps4-pro",
+      "category": "playstation",
+      "name": "بلايستيشن 4 برو معدل",
+      "price": 13500,
+      "price_note": "بدراعين + ألعاب",
+      "image": "assets/img/products/ps4-pro.jpg",
+      "bundle": {
+        "label": "جرابين + شنطة + شاحن",
+        "price": 14000,
+        "label_en": "2 controller cases + bag + charger"
+      },
+      "in_stock": true,
+      "name_en": "PlayStation 4 Pro, modded",
+      "price_note_en": "Two controllers + games"
+    },
+    {
+      "id": "ps5-slim-digital",
+      "category": "playstation",
+      "name": "بلايستيشن 5 سليم ديجيتال",
+      "price": 37000,
+      "price_note": "نسخة ديجيتال",
+      "image": "assets/img/products/ps5-slim-digital.jpg",
+      "in_stock": true,
+      "name_en": "PlayStation 5 Slim Digital",
+      "price_note_en": "Digital edition"
+    },
+    {
+      "id": "ds4-high-copy",
+      "category": "controllers",
+      "name": "دراع بلايستيشن 4 هاي كوبي جديد",
+      "price": 600,
+      "image": "assets/img/products/ds4.jpg",
+      "in_stock": true,
+      "name_en": "PlayStation 4 controller, high copy, new",
+      "price_note_en": null
+    },
+    {
+      "id": "ds5-import",
+      "category": "controllers",
+      "name": "دراع بلايستيشن 5 استيراد",
+      "price": 2500,
+      "image": "assets/img/products/dualsense.jpg",
+      "in_stock": true,
+      "name_en": "PlayStation 5 controller, imported",
+      "price_note_en": null
+    },
+    {
+      "id": "dock-dobe-tp4-002",
+      "category": "accessories",
+      "name": "قاعدة شحن مزدوجة DOBE TP4-002",
+      "price_note": "بلايستيشن 4",
+      "price": null,
+      "in_stock": true,
+      "name_en": "DOBE TP4-002 dual charging dock",
+      "price_note_en": "PlayStation 4"
+    },
+    {
+      "id": "dock-dual-ps4",
+      "category": "accessories",
+      "name": "قاعدة شحن مزدوجة لدراعات البلايستيشن 4",
+      "price": null,
+      "in_stock": true,
+      "name_en": "Dual charging dock for PS4 controllers",
+      "price_note_en": null
+    },
+    {
+      "id": "case-silicone-ps4",
+      "category": "accessories",
+      "name": "جراب دراع بلايستيشن 4 سيليكون",
+      "price_note": "رسومات سبايدر وغيرها",
+      "price": null,
+      "in_stock": true,
+      "name_en": "Silicone PS4 controller case",
+      "price_note_en": "Spider-Man and other prints"
+    },
+    {
+      "id": "case-dobe",
+      "category": "accessories",
+      "name": "جراب دراع ماركة DOBE",
+      "price_note": "3 ألوان: أزرق، أحمر، أسود",
+      "price": null,
+      "in_stock": true,
+      "name_en": "DOBE controller case",
+      "price_note_en": "3 colours: blue, red, black"
+    }
+  ]
+}
