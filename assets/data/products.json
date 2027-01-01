@@ -118,7 +118,8 @@
       "in_stock": true,
       "name_en": "Dual charging dock for PS4 controllers",
       "price_note_en": "DOBE TP4-002 — charges two controllers at once",
-      "image": "assets/img/products/dock-dobe-tp4-002.jpg"
+      "image": "assets/img/products/dock-dobe-tp4-002-promo.jpg",
+      "frame": "dark"
     },
     {
       "id": "dock-dual-ps4",
@@ -155,10 +156,11 @@
       "name": "طقم حماية 3 في 1 لدراعات PS5",
       "price": 300,
       "price_note": "جراب سيليكون + كفرات عصا + ستيكرات",
-      "image": "assets/img/products/case-ps5-3in1.jpg",
+      "image": "assets/img/products/case-ps5-3in1-promo.jpg",
       "in_stock": true,
       "name_en": "PS5 controller 3-in-1 protection set",
-      "price_note_en": "Silicone cover + thumb grips + stickers"
+      "price_note_en": "Silicone cover + thumb grips + stickers",
+      "frame": "dark"
     }
   ]
 }
