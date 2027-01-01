@@ -90,7 +90,7 @@
 
   function bundleBlock() {
     return '<section class="bundle" id="bundle">' +
-      '<div class="bundle-media"><img src="assets/img/products/bundle-photo.jpg" alt="الباكدج: شنطة وجرابين ودراعين وشاحن مزدوج DOBE" width="800" height="800" loading="lazy"></div>' +
+      '<div class="bundle-media"><img src="assets/img/products/bundle-photo.jpg?v=20270102" alt="الباكدج: شنطة وجرابين ودراعين وشاحن مزدوج DOBE" width="800" height="800" loading="lazy"></div>' +
       '<div class="bundle-body">' +
         '<span class="kicker">الباكدج</span>' +
         '<h3>الباكدج يشمل</h3>' +
