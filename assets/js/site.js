@@ -126,7 +126,7 @@
       (hasPrice ? ' — السعر: ' + money(p.price) + ' ج.م' : '') +
       (p.bundle ? '، وعايز أعرف عرض ' + p.bundle.label : '') +
       '. ممكن أعرف مصاريف الشحن؟';
-    return '<article class="pcard">' +
+    return '<article class="pcard' + (p.frame === 'dark' ? ' is-dark' : '') + '">' +
       '<div class="ph">' + (p.badge ? '<span class="tag">' + esc(p.badge) + '</span>' : '') + media + '</div>' +
       '<div class="pb"><h3 class="pname">' + esc(nm(p, 'name')) + '</h3>' +
       (nm(p, 'price_note') ? '<div class="pmeta">' + esc(nm(p, 'price_note')) + '</div>' : '') +
