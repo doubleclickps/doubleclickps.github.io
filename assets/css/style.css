@@ -557,3 +557,13 @@ html[dir="ltr"] .lang-switch{font-family:"Barlow Semi Condensed",Cairo,sans-seri
 .pay-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
 .soc-row{flex-wrap:wrap;margin-top:16px}
 .map-row{margin-top:14px}
+
+/* installments row */
+.inst{margin-top:20px;padding-top:16px;border-top:1px solid var(--line)}
+.inst-label{display:block;font-size:.78rem;font-weight:800;color:var(--muted);margin-bottom:10px;letter-spacing:.02em}
+.inst-row{display:flex;flex-wrap:wrap;gap:8px}
+.inst-chip{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:0 15px;border:1px solid var(--line);border-radius:12px;background:#fff;font-weight:800;font-size:.98rem;letter-spacing:-.01em;color:var(--c,#101828);box-shadow:0 1px 2px rgba(16,24,40,.04)}
+.inst-chip.is-card{color:#036d9f;border-color:#cfe6f2;background:#f4fafd}
+.inst-note{margin:14px 0 0;font-size:.9rem;font-weight:600;color:var(--body);line-height:1.7}
+.inst-note a{color:#fc0201;font-weight:800;text-decoration:none}
+.inst-note a:hover{text-decoration:underline}
