@@ -112,12 +112,12 @@
     {
       "id": "dock-dobe-tp4-002",
       "category": "accessories",
-      "name": "شاحن مزدوج لدراعات PS4 — DOBE TP4-002",
-      "price_note": "يشحن دراعين مع بعض",
+      "name": "شاحن مزدوج لدراعات PS4",
+      "price_note": "DOBE TP4-002 — يشحن دراعين مع بعض",
       "price": 400,
       "in_stock": true,
-      "name_en": "Dual charging dock for PS4 controllers — DOBE TP4-002",
-      "price_note_en": "Charges two controllers at once",
+      "name_en": "Dual charging dock for PS4 controllers",
+      "price_note_en": "DOBE TP4-002 — charges two controllers at once",
       "image": "assets/img/products/dock-dobe-tp4-002.jpg"
     },
     {
