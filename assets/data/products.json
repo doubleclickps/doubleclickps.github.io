@@ -112,12 +112,13 @@
     {
       "id": "dock-dobe-tp4-002",
       "category": "accessories",
-      "name": "قاعدة شحن مزدوجة DOBE TP4-002",
-      "price_note": "بلايستيشن 4",
-      "price": null,
+      "name": "شاحن مزدوج لدراعات PS4 — DOBE TP4-002",
+      "price_note": "يشحن دراعين مع بعض",
+      "price": 400,
       "in_stock": true,
-      "name_en": "DOBE TP4-002 dual charging dock",
-      "price_note_en": "PlayStation 4"
+      "name_en": "Dual charging dock for PS4 controllers — DOBE TP4-002",
+      "price_note_en": "Charges two controllers at once",
+      "image": "assets/img/products/dock-dobe-tp4-002.jpg"
     },
     {
       "id": "dock-dual-ps4",
@@ -147,6 +148,17 @@
       "in_stock": true,
       "name_en": "DOBE controller case",
       "price_note_en": "3 colours: blue, red, black"
+    },
+    {
+      "id": "case-ps5-3in1",
+      "category": "accessories",
+      "name": "طقم حماية 3 في 1 لدراعات PS5",
+      "price": 300,
+      "price_note": "جراب سيليكون + كفرات عصا + ستيكرات",
+      "image": "assets/img/products/case-ps5-3in1.jpg",
+      "in_stock": true,
+      "name_en": "PS5 controller 3-in-1 protection set",
+      "price_note_en": "Silicone cover + thumb grips + stickers"
     }
   ]
 }
