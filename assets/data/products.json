@@ -1,5 +1,5 @@
 {
-  "_howto": "ده الملف الوحيد اللي بيتعدل لما تيجي منتجات جديدة. كل منتج: { \"id\": \"p1\", \"category\": \"playstation\", \"name\": \"اسم المنتج\", \"price\": 8500, \"price_note\": \"سطر توضيحي\", \"image\": \"assets/img/products/p1.jpg\", \"badge\": \"جديد\", \"in_stock\": true, \"bundle\": { \"label\": \"جرابين + شنطة + شاحن\", \"price\": 9000 } }. لو price فاضي أو null بتظهر \"اسأل عن السعر\". لو مفيش image بتظهر أيقونة الفئة مع كلمة \"صورة قريبًا\" — الصور بتتحط في assets/img/products. bundle اختياري وبيظهر كسطر عرض تحت السعر.",
+  "_howto": "ده الملف الوحيد اللي بيتعدل لما تيجي منتجات جديدة. كل منتج: { \"id\": \"p1\", \"category\": \"playstation\", \"name\": \"اسم المنتج\", \"price\": 8500, \"price_note\": \"سطر توضيحي\", \"image\": \"assets/img/products/p1.jpg\", \"badge\": \"جديد\", \"in_stock\": true, \"bundle\": { \"label\": \"جرابين + شنطة + شاحن\", \"price\": 9000 } }. لو price فاضي أو null بتظهر \"اسأل عن السعر\". لو مفيش image بتظهر أيقونة الفئة مع كلمة \"صورة قريبًا\" — الصور بتتحط في assets/img/products. bundle اختياري وبيظهر كسطر عرض تحت السعر. لو فيه نسخة إنجليزية من الصورة اسمها بيتحط في image_en (نفس المسار + -en قبل .jpg) وبتظهر في صفحة /en.",
   "categories": [
     {
       "id": "playstation",
@@ -44,7 +44,8 @@
       },
       "in_stock": true,
       "name_en": "PlayStation 4 Fat, modded",
-      "price_note_en": "Two controllers + games"
+      "price_note_en": "Two controllers + games",
+      "image_en": "assets/img/products/ps4-fat-en.jpg"
     },
     {
       "id": "ps4-slim",
@@ -60,7 +61,8 @@
       },
       "in_stock": true,
       "name_en": "PlayStation 4 Slim, modded",
-      "price_note_en": "Two controllers + games"
+      "price_note_en": "Two controllers + games",
+      "image_en": "assets/img/products/ps4-slim-en.jpg"
     },
     {
       "id": "ps4-pro",
@@ -76,7 +78,8 @@
       },
       "in_stock": true,
       "name_en": "PlayStation 4 Pro, modded",
-      "price_note_en": "Two controllers + games"
+      "price_note_en": "Two controllers + games",
+      "image_en": "assets/img/products/ps4-pro-en.jpg"
     },
     {
       "id": "ps5-slim-digital",
@@ -87,7 +90,8 @@
       "image": "assets/img/products/ps5-slim-digital.jpg",
       "in_stock": true,
       "name_en": "PlayStation 5 Slim Digital",
-      "price_note_en": "Digital edition"
+      "price_note_en": "Digital edition",
+      "image_en": "assets/img/products/ps5-slim-digital-en.jpg"
     },
     {
       "id": "ds4-high-copy",
@@ -97,7 +101,8 @@
       "image": "assets/img/products/ds4.jpg",
       "in_stock": true,
       "name_en": "PlayStation 4 controller, high copy, new",
-      "price_note_en": null
+      "price_note_en": null,
+      "image_en": "assets/img/products/ds4-en.jpg"
     },
     {
       "id": "ds5-import",
@@ -107,19 +112,18 @@
       "image": "assets/img/products/dualsense.jpg",
       "in_stock": true,
       "name_en": "PlayStation 5 controller, imported",
-      "price_note_en": null
+      "price_note_en": null,
+      "image_en": "assets/img/products/dualsense-en.jpg"
     },
     {
       "id": "dock-dobe-tp4-002",
       "category": "accessories",
-      "name": "شاحن مزدوج لدراعات PS4",
-      "price_note": "DOBE TP4-002 — يشحن دراعين مع بعض",
-      "price": 400,
+      "name": "قاعدة شحن مزدوجة DOBE TP4-002",
+      "price_note": "بلايستيشن 4",
+      "price": null,
       "in_stock": true,
-      "name_en": "Dual charging dock for PS4 controllers",
-      "price_note_en": "DOBE TP4-002 — charges two controllers at once",
-      "image": "assets/img/products/dock-dobe-tp4-002-promo.jpg",
-      "frame": "dark"
+      "name_en": "DOBE TP4-002 dual charging dock",
+      "price_note_en": "PlayStation 4"
     },
     {
       "id": "dock-dual-ps4",
@@ -149,18 +153,6 @@
       "in_stock": true,
       "name_en": "DOBE controller case",
       "price_note_en": "3 colours: blue, red, black"
-    },
-    {
-      "id": "case-ps5-3in1",
-      "category": "accessories",
-      "name": "طقم حماية 3 في 1 لدراعات PS5",
-      "price": 300,
-      "price_note": "جراب سيليكون + كفرات عصا + ستيكرات",
-      "image": "assets/img/products/case-ps5-3in1-promo.jpg",
-      "in_stock": true,
-      "name_en": "PS5 controller 3-in-1 protection set",
-      "price_note_en": "Silicone cover + thumb grips + stickers",
-      "frame": "dark"
     }
   ]
 }
