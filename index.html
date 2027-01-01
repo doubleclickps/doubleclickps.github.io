@@ -27,6 +27,7 @@
       <div class="head-actions">
         <a class="icon-btn" href="tel:01110008151"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-phone"/></svg><span dir="ltr">01110008151</span></a>
         <a class="btn btn-red btn-sm" href="https://wa.me/201117688394" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="assets/img/icons.svg#i-chat"/></svg>اطلب على واتساب</a>
+        <a class="lang-switch" id="langSwitch" href="en/" hreflang="en" lang="en" aria-label="English version">EN</a>
         <button class="burger" id="burger" aria-label="القائمة" aria-expanded="false" aria-controls="nav"><span></span></button>
       </div>
     </div>
@@ -323,5 +324,10 @@
 </footer>
 
 <script src="assets/js/site.js" defer></script>
+<script>
+(function(){var a=document.getElementById('langSwitch');if(!a)return;
+var m={'#products':'en/products.html','#repairs':'en/repairs.html','#contact':'en/contact.html'};
+function u(){a.href=m[location.hash]||'en/';}u();window.addEventListener('hashchange',u);})();
+</script>
 </body>
 </html>
