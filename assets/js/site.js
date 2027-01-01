@@ -89,18 +89,15 @@
   function waOrder(msg) { return WA_BASE + encodeURIComponent(msg).replace(/%20/g, '+'); }
 
   function bundleBlock() {
+    var items = T.b.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
     return '<section class="bundle" id="bundle">' +
-      '<div class="bundle-media"><img src="assets/img/products/bundle-photo.jpg" alt="الباكدج: شنطة وجرابين ودراعين وشاحن مزدوج DOBE" width="800" height="800" loading="lazy"></div>' +
+      '<div class="bundle-media"><img src="' + A + 'img/products/bundle-photo.jpg" alt="' + esc(T.bundleAlt) + '" width="800" height="800" loading="lazy"></div>' +
       '<div class="bundle-body">' +
-        '<span class="kicker">الباكدج</span>' +
-        '<h3>الباكدج يشمل</h3>' +
-        '<ul class="bundle-list">' +
-          '<li>دراعين</li><li>جرابين للدراعين</li><li>شنطة</li><li>شاحن مزدوج DOBE</li>' +
-          '<li>جهاز معدّل بالألعاب</li><li>الألعاب حسب اختيارك</li>' +
-        '</ul>' +
-        '<p class="bundle-note">بيزيد 500 جنيه على سعر الجهاز، والسعر النهائي مكتوب في كارت كل جهاز.</p>' +
-        '<a class="btn btn-red" href="' + waOrder('أهلاً Double Click، عايز أعرف تفاصيل الباكدج: دراعين + جرابين للدراعين + شنطة + شاحن مزدوج DOBE مع جهاز معدل بالألعاب.') +
-        '" target="_blank" rel="noopener">اطلب الباكدج على واتساب</a>' +
+        '<span class="kicker">' + esc(T.kicker) + '</span>' +
+        '<h3>' + esc(T.bundleH) + '</h3>' +
+        '<ul class="bundle-list">' + items + '</ul>' +
+        '<p class="bundle-note">' + esc(T.bundleNote) + '</p>' +
+        '<a class="btn btn-red" href="' + waOrder(T.waBundle) + '" target="_blank" rel="noopener">' + esc(T.orderBundle) + '</a>' +
       '</div></section>';
   }
 
