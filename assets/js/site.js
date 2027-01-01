@@ -89,15 +89,18 @@
   function waOrder(msg) { return WA_BASE + encodeURIComponent(msg).replace(/%20/g, '+'); }
 
   function bundleBlock() {
-    var items = T.b.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join('');
     return '<section class="bundle" id="bundle">' +
-      '<div class="bundle-media"><img src="' + A + 'img/products/bundle-photo.jpg" alt="' + esc(T.bundleAlt) + '" width="800" height="800" loading="lazy"></div>' +
+      '<div class="bundle-media"><img src="assets/img/products/bundle-photo.jpg" alt="الباكدج: شنطة وجرابين ودراعين وشاحن مزدوج DOBE" width="800" height="800" loading="lazy"></div>' +
       '<div class="bundle-body">' +
-        '<span class="kicker">' + esc(T.kicker) + '</span>' +
-        '<h3>' + esc(T.bundleH) + '</h3>' +
-        '<ul class="bundle-list">' + items + '</ul>' +
-        '<p class="bundle-note">' + esc(T.bundleNote) + '</p>' +
-        '<a class="btn btn-red" href="' + waOrder(T.waBundle) + '" target="_blank" rel="noopener">' + esc(T.orderBundle) + '</a>' +
+        '<span class="kicker">الباكدج</span>' +
+        '<h3>الباكدج يشمل</h3>' +
+        '<ul class="bundle-list">' +
+          '<li>دراعين</li><li>جرابين للدراعين</li><li>شنطة</li><li>شاحن مزدوج DOBE</li>' +
+          '<li>جهاز معدّل بالألعاب</li><li>الألعاب حسب اختيارك</li>' +
+        '</ul>' +
+        '<p class="bundle-note">بيزيد 500 جنيه على سعر الجهاز، والسعر النهائي مكتوب في كارت كل جهاز.</p>' +
+        '<a class="btn btn-red" href="' + waOrder('أهلاً Double Click، عايز أعرف تفاصيل الباكدج: دراعين + جرابين للدراعين + شنطة + شاحن مزدوج DOBE مع جهاز معدل بالألعاب.') +
+        '" target="_blank" rel="noopener">اطلب الباكدج على واتساب</a>' +
       '</div></section>';
   }
 
@@ -111,8 +114,9 @@
   }
 
   function productCard(p, cat) {
-    var media = p.image
-      ? '<img src="' + esc(p.image.replace(/^assets\//, A)) + '" alt="' + esc(nm(p, 'name')) + '" loading="lazy" width="800" height="800">'
+    var pimg = (EN && p.image_en) ? p.image_en : p.image;
+    var media = pimg
+      ? '<img src="' + esc(pimg.replace(/^assets\//, A)) + '" alt="' + esc(nm(p, 'name')) + '" loading="lazy" width="800" height="800">'
       : '<svg aria-hidden="true"><use href="' + A + 'img/icons.svg#' + esc((cat && cat.icon) || 'i-chip') + '"/></svg>' +
         '<span class="ph-note">' + T.phSoon + '</span>';
     var hasPrice = !(p.price === null || p.price === undefined || p.price === '');
@@ -126,7 +130,7 @@
       (hasPrice ? ' — السعر: ' + money(p.price) + ' ج.م' : '') +
       (p.bundle ? '، وعايز أعرف عرض ' + p.bundle.label : '') +
       '. ممكن أعرف مصاريف الشحن؟';
-    return '<article class="pcard' + (p.frame === 'dark' ? ' is-dark' : '') + '">' +
+    return '<article class="pcard">' +
       '<div class="ph">' + (p.badge ? '<span class="tag">' + esc(p.badge) + '</span>' : '') + media + '</div>' +
       '<div class="pb"><h3 class="pname">' + esc(nm(p, 'name')) + '</h3>' +
       (nm(p, 'price_note') ? '<div class="pmeta">' + esc(nm(p, 'price_note')) + '</div>' : '') +
